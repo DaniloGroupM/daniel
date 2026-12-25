@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Cápsula do Daniel</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bangers&family=Figtree:wght@400;600;800&display=swap">
+<style>
+:root,:root[data-theme]{color-scheme:light;--sol:#ffd02e;--ink:#1d1426;--papel:#fffdf6;--coral:#f0503c;--mar:#0b8f8a;--uva:#4b2a75}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html,body{margin:0}
+body{background:var(--sol);color:var(--ink);font:17px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Bangers,Impact,sans-serif;font-weight:400;line-height:1.05;letter-spacing:.02em;margin:0;text-wrap:balance}
+h1{font-size:clamp(38px,10vw,58px)}h2{font-size:32px}h3{font-size:25px}p{margin:0}
+.cx{max-width:760px;margin:auto;padding:0 18px}
+button,.bt{font:800 17px/1.2 Figtree,system-ui,sans-serif;min-height:50px;padding:12px 20px;border:3px solid var(--ink);border-radius:12px;background:var(--papel);color:var(--ink);box-shadow:4px 4px 0 var(--ink);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
+button:active,.bt:active{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--ink)}
+button:disabled{opacity:.5;cursor:default}
+.forte{background:var(--uva);color:#fff}.leve{box-shadow:none;border-color:transparent;background:none;text-decoration:underline}
+input,textarea{font:16px/1.4 Figtree,system-ui,sans-serif;width:100%;padding:13px 14px;border:3px solid var(--ink);border-radius:12px;background:#fff;color:var(--ink)}
+:focus-visible{outline:4px solid var(--mar);outline-offset:3px}
+label{font-weight:800}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div id="demo" style="background:var(--ink);color:#fff;padding:9px 18px;font-size:14px;text-align:center" hidden>Demonstração: nada é enviado nem guardado.</div>
+
+<main id="v-convidado" hidden>
+<style>
+.topo{background:var(--sol) radial-gradient(#f4b400 22%,transparent 24%) 0 0/16px 16px;border-bottom:4px solid var(--ink);overflow:hidden}
+.topo svg{display:block;width:100%;height:auto;max-height:400px}
+.titulo{padding-top:26px;padding-bottom:18px;display:grid;gap:10px}
+.titulo p{font-weight:600;max-width:34em}
+.corpo{background:var(--papel);padding:28px 0 60px}
+.quem{display:grid;gap:14px;margin-bottom:30px}
+.ok{display:flex;gap:12px;align-items:flex-start;font-weight:400;font-size:15px}
+.ok input{width:26px;height:26px;flex:none;margin:0;accent-color:var(--uva)}
+.missoes{display:grid;gap:18px;margin-top:16px}
+.m{border:4px solid var(--ink);border-radius:18px;padding:20px;display:grid;gap:12px;position:relative;color:#fff}
+.m p{max-width:30em}.m div{display:flex;flex-wrap:wrap;gap:12px}
+.m1{background:var(--mar)}.m2{background:#c93422}.m3{background:var(--uva)}
+.selo{position:absolute;right:14px;top:-16px;transform:rotate(7deg);background:var(--sol);color:var(--ink);border:3px solid var(--ink);border-radius:10px;font:24px Bangers,Impact,sans-serif;padding:4px 14px}
+.aviso{font-weight:800;color:#b3230f}
+#fila{position:sticky;bottom:0;background:var(--ink);color:#fff;padding:12px 18px;display:flex;gap:14px;align-items:center;justify-content:center;font-weight:600;min-height:56px;flex-wrap:wrap}
+#fila button{min-height:44px;padding:8px 16px;box-shadow:none}
+</style>
+<header class="topo">
+<div class="cx titulo"><h1>Daniel faz 4 anos e tem 3 missões para você</h1>
+<p>Suas fotos e recados entram numa cápsula. Ele vai abrir quando fizer 15.</p></div>
+<svg viewBox="0 0 760 330" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Um pequeno herói de capa sobre um número 4 gigante, no meio da cidade">
+<defs><linearGradient id="ceu" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff9d3b"/><stop offset="1" stop-color="#f0503c"/></linearGradient><clipPath id="c4"><path d="M392 118h72v112h30v52h-30v48h-68v-48H284v-50z"/></clipPath></defs>
+<circle cx="390" cy="230" r="205" fill="url(#ceu)" stroke="#1d1426" stroke-width="5"/>
+<g fill="#fff6d8"><path d="M60 92c4-22 34-26 44-8 14-8 32 0 32 16h20c10 0 10 16 0 16H52c-16 0-12-24 8-24z"/><path d="M620 62c4-20 32-24 42-8 14-6 28 2 30 14h18c10 0 10 15 0 15h-98c-15 0-10-21 8-21z"/></g>
+<g fill="#b8488a"><path d="M0 190h54v140H0zM74 160h50v170H74zM646 150h52v180h-52zM712 186h48v144h-48zM210 178h44v152h-44zM536 170h46v160h-46z"/></g>
+<g fill="#4b2a75" stroke="#1d1426" stroke-width="4"><path d="M28 226h76v110H28zM118 196h70v140h-70zM196 240h70v100h-70zM508 222h66v114h-66zM586 194h64v140h-64zM660 230h76v106h-76z"/><path d="M150 196v-34M618 194v-30"/></g>
+<g fill="#ffd02e"><path d="M42 244h14v16H42zM74 244h14v16H74zM42 276h14v16H42zM132 214h13v16h-13zM160 214h13v16h-13zM160 246h13v16h-13zM132 278h13v16h-13zM212 258h13v16h-13zM238 290h13v16h-13zM522 240h13v16h-13zM548 272h13v16h-13zM600 212h13v16h-13zM626 244h13v16h-13zM600 276h13v16h-13zM676 248h14v16h-14zM706 280h14v16h-14z"/></g>
+<path d="M400 126h72v112h30v52h-30v48h-68v-48H292v-50z" fill="#1d1426"/>
+<path d="M392 118h72v112h30v52h-30v48h-68v-48H284v-50z" fill="#fffdf6" stroke="#1d1426" stroke-width="6" stroke-linejoin="round"/>
+<path clip-path="url(#c4)" d="M438 110h70v230h-70z" fill="#ffe28a"/>
+<path d="M396 172v58h-46z" fill="#f0503c" stroke="#1d1426" stroke-width="6" stroke-linejoin="round"/>
+<g stroke="#1d1426" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+<path d="M420 58c30 0 66 4 104-16-8 22 4 34 20 40-40 26-84 24-122 4z" fill="#f0503c"/>
+<path d="M414 92l-10 26h20l6-18 10 18h20l-14-28z" fill="#4b2a75"/>
+<path d="M410 56h34l4 40h-42z" fill="#0b8f8a"/>
+<path d="M412 62l-28-24" stroke-width="15"/><path d="M412 62l-28-24" stroke="#0b8f8a" stroke-width="8"/>
+<path d="M442 64l18 16-16 12" fill="none" stroke-width="14"/><path d="M442 64l18 16-16 12" fill="none" stroke="#0b8f8a" stroke-width="7"/>
+<circle cx="381" cy="35" r="8" fill="#c98256"/>
+<circle cx="426" cy="32" r="25" fill="#c98256"/>
+<path d="M401 28c-2-34 50-36 51-1-10-2-15-8-18-13-8 9-20 13-33 14z" fill="#3a2015"/>
+<path d="M402 29h48v11c-9 6-17 4-22-1-7 6-18 7-26 1z" fill="#ffd02e"/>
+</g><g fill="#1d1426"><circle cx="415" cy="35" r="3"/><circle cx="438" cy="35" r="3"/></g>
+<path d="M419 46q7 7 15 0" fill="none" stroke="#1d1426" stroke-width="3" stroke-linecap="round"/>
+<path d="M427 66l4 8 9 1-7 6 2 9-8-5-8 5 2-9-7-6 9-1z" fill="#ffd02e"/>
+</svg></header>
+<div class="corpo"><div class="cx">
+<section class="quem">
+<div><label for="nome">Quem está na missão?</label><input id="nome" autocomplete="name" maxlength="60" placeholder="Ex.: Tia Ana"></div>
+<label class="ok" for="aceite"><input id="aceite" type="checkbox"><span>Autorizo a família do Daniel a guardar o que eu enviar. Se aparecer outra criança, tenho o ok dos responsáveis.</span></label>
+<p class="aviso" id="falta" role="alert" hidden></p>
+</section>
+<h2>Suas missões</h2>
+<div class="missoes">
+<section class="m m1"><span class="selo" id="s1" hidden>Cumprida!</span><h3>Registre a festa</h3><p>Mande as fotos que só você tirou. Pode escolher várias.</p><div><button data-foto="Registre a festa">Enviar fotos</button></div></section>
+<section class="m m2"><span class="selo" id="s2" hidden>Cumprida!</span><h3>Faça sua pose de herói</h3><p>Sozinho ou com a turma toda. Quanto mais exagerada, melhor.</p><div><button data-foto="Pose de herói">Tirar a foto</button></div></section>
+<section class="m m3"><span class="selo" id="s3" hidden>Cumprida!</span><h3>Fale com o Daniel de 15 anos</h3><p>Como ele é hoje, aos 4? O que você deseja para ele? Você tem 30 segundos.</p><div><button data-rec="video">Gravar vídeo</button><button data-rec="audio">Só a voz</button><button data-rec="texto">Escrever</button></div></section>
+</div></div></div>
+<div id="fila" role="status" hidden><span id="filatxt"></span><button id="denovo" hidden>Tentar de novo</button></div>
+<input id="arqfoto" type="file" accept="image/*" multiple hidden><input id="arqvideo" type="file" accept="video/*" capture="user" hidden>
+</main>
+
+<dialog id="rec" aria-labelledby="rect">
+<style>
+dialog{border:4px solid var(--ink);border-radius:20px;background:var(--papel);color:var(--ink);padding:20px;width:min(94vw,480px);max-height:94dvh;overflow:auto}
+dialog::backdrop{background:#1d1426d9}
+#rec[open]{display:grid;gap:14px}
+#rec video{width:100%;aspect-ratio:3/4;max-height:54dvh;object-fit:cover;background:var(--ink);border-radius:14px}
+#rec video.espelho{transform:scaleX(-1)}
+#rec audio{width:100%}
+.tempo{font:60px/1 Bangers,Impact,sans-serif;text-align:center}
+.linha{display:flex;flex-wrap:wrap;gap:12px}.linha>*{flex:1 1 140px}
+</style>
+<h2 id="rect">Seu recado</h2>
+<p id="recp"></p>
+<video id="cam" playsinline hidden></video><audio id="ouvir" controls hidden></audio>
+<div class="tempo" id="tempo" hidden>30</div>
+<textarea id="texto" rows="6" maxlength="2000" aria-label="Seu recado" placeholder="Daniel, quando você tinha 4 anos..." hidden></textarea>
+<div class="linha"><button id="rgravar" class="forte">Gravar</button><button id="rparar" class="forte" hidden>Parar</button><button id="renviar" class="forte" hidden>Guardar na cápsula</button><button id="rrefazer" hidden>Refazer</button></div>
+<button id="rfechar" class="leve">Cancelar</button>
+</dialog>
+
+<main id="v-familia" hidden>
+<style>
+#v-familia{background:var(--papel);min-height:100dvh;padding:34px 0 60px}
+#v-familia .cx{max-width:1100px;display:grid;gap:20px}
+#entrar{display:grid;gap:14px;max-width:420px}
+#album{display:grid;gap:20px}
+#grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:18px}
+.it{border:3px solid var(--ink);border-radius:16px;overflow:hidden;background:#fff;display:grid;grid-template-rows:240px auto}
+.it .q{background:var(--uva);color:#fff;display:grid;place-items:center;overflow:auto}
+.it img,.it video{width:100%;height:240px;object-fit:cover;display:block}.it audio{width:92%}
+.it .q p{padding:16px;white-space:pre-wrap;overflow-wrap:anywhere;align-self:start}
+.it .r{padding:12px 14px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.it .r button{min-height:44px;padding:8px 10px;font-size:14px}
+</style>
+<div class="cx"><h1>Cápsula do Daniel</h1>
+<form id="entrar"><label for="senha">Código da família</label><input id="senha" type="password" autocomplete="off"><button class="forte">Abrir a cápsula</button><p id="erro" class="aviso" role="alert" hidden></p></form>
+<section id="album" hidden><p id="conta"></p><div class="linha" style="max-width:620px"><button id="atualizar">Atualizar</button><a class="bt" id="drive" target="_blank" rel="noopener" hidden>Abrir no Drive</a></div><div id="grade"></div><button id="mais" hidden>Mostrar mais</button></section></div>
+</main>
+
+<main id="v-placa" hidden>
+<style>
+#v-placa{padding:26px 16px 50px;display:grid;gap:22px;justify-items:center;background:var(--papel);min-height:100dvh}
+.placa{width:min(100%,148mm);aspect-ratio:148/210;border:5px solid var(--ink);border-radius:20px;background:var(--sol) radial-gradient(#f4b400 22%,transparent 24%) 0 0/16px 16px;padding:7%;display:flex;flex-direction:column;align-items:center;justify-content:space-between;text-align:center;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.placa h1{font-size:clamp(36px,10vw,62px)}
+.placa p{font-weight:800;font-size:clamp(16px,4vw,21px);line-height:1.35}
+#qr{background:#fff;border:5px solid var(--ink);border-radius:18px;padding:16px;width:62%;aspect-ratio:1;display:grid;place-items:center}
+#qr svg{width:100%;height:auto;display:block}
+@media print{@page{size:A5;margin:0}body,#v-placa{background:#fff}#v-placa{padding:0;display:block;min-height:0}.placa{width:148mm;height:209mm;border-radius:0}#imprimir,#demo,.dica{display:none!important}}
+</style>
+<section class="placa"><h1>Missão secreta do Daniel</h1><div id="qr"></div><p>Aponte a câmera do celular, mande suas fotos e deixe um recado para ele abrir aos 15 anos.</p></section>
+<button id="imprimir" class="forte">Imprimir placa A5</button><p class="dica" style="text-align:center">Se o botão não abrir, use Imprimir no menu do navegador.</p>
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+<script>
+{
+const API='https://script.google.com/macros/s/AKfycbwSVlLbPLEAWjXm46cNEHfUtbgDeDCZ8gJ4fDRNByT-NFBuDBHq3vOzI9OHWx3LiuWtCA/exec',SITE=location.origin+location.pathname,real=API.startsWith('https://');
+const $=i=>document.getElementById(i),ver=(i,s)=>{$(i).hidden=!s};
+const MAX=25*1024*1024,LIM=30,local=[];
+const novoId=()=>self.crypto?.randomUUID?.()||Date.now()+'-'+Math.random().toString(36).slice(2);
+
+async function api(d){
+  if(!real)return falso(d);
+  const r=await fetch(API,{method:'POST',credentials:'omit',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(d)});
+  const j=await r.json();
+  if(!j.ok){const e=new Error(j.erro||'Não deu certo.');e.fim=true;throw e}
+  return j;
+}
+/* Demonstração: guarda só na memória desta tela */
+async function falso(d){
+  await new Promise(r=>setTimeout(r,500));
+  if(d.acao==='enviar'){local.push({id:d.envio,tipo:d.tipo,nome:d.nome,missao:d.missao,quando:new Date().toISOString(),mime:d.mime,dados:d.dados,texto:d.texto});return{}}
+  if(d.acao==='listar')return{itens:[{id:'ex',tipo:'texto',nome:'Exemplo',missao:'',quando:new Date().toISOString(),texto:'Aqui aparecem as fotos, os vídeos e os recados dos convidados.'},...local]};
+  if(d.acao==='arquivo')return d.id==='ex'?{mime:'text/plain',texto:'Aqui aparecem as fotos, os vídeos e os recados dos convidados.'}:local.find(x=>x.id===d.id);
+  const i=local.findIndex(x=>x.id===d.id);if(i>=0)local.splice(i,1);return{};
+}
+
+/* ---------- Convidado ---------- */
+const fila=[];let andando=false,feitos=0,missao='',tocada='';
+function pronto(){
+  const n=$('nome').value.trim(),a=$('aceite').checked;
+  if(n&&a){ver('falta',0);return true}
+  $('falta').textContent=n?'Marque a autorização para continuar.':'Escreva seu nome para começar.';
+  ver('falta',1);$(n?'aceite':'nome').focus();$('falta').scrollIntoView({block:'center'});return false;
+}
+function base64(b){return new Promise((ok,no)=>{const f=new FileReader();f.onload=()=>ok(f.result.slice(f.result.indexOf(',')+1));f.onerror=()=>no(f.error);f.readAsDataURL(b)})}
+async function reduzir(f){
+  try{
+    const b=await createImageBitmap(f,{imageOrientation:'from-image'}),k=Math.min(1,2000/Math.max(b.width,b.height)),c=document.createElement('canvas');
+    c.width=Math.round(b.width*k);c.height=Math.round(b.height*k);c.getContext('2d').drawImage(b,0,0,c.width,c.height);b.close();
+    return await new Promise(r=>c.toBlob(x=>r(x||f),'image/jpeg',.86));
+  }catch(e){return f}
+}
+function por(tipo,blob,m,selo,texto){
+  fila.push({tipo,blob,texto,missao:m,selo,envio:novoId(),nome:$('nome').value.trim(),falhas:0,estado:'espera'});andar();
+}
+function status(){
+  const f=fila.filter(x=>x.estado!=='ok'),ruim=f.filter(x=>x.estado==='erro');
+  ver('fila',fila.length>0);ver('denovo',ruim.length&&!andando);
+  $('filatxt').textContent=andando?`Enviando ${feitos+1} de ${fila.length}. Não feche a tela.`:ruim.length?ruim[0].msg:`${feitos} ${feitos===1?'item guardado':'itens guardados'} na cápsula. Obrigado!`;
+}
+async function andar(){
+  if(andando)return;andando=true;let x;
+  while(x=fila.find(i=>i.estado==='espera')){
+    status();
+    try{
+      const d={acao:'enviar',tipo:x.tipo,missao:x.missao,nome:x.nome,aceite:true,envio:x.envio,mime:'text/plain'};
+      if(x.tipo==='texto')d.texto=x.texto;
+      else{
+        const b=x.tipo==='foto'?await reduzir(x.blob):x.blob;
+        if(b.size>MAX){const e=new Error(x.tipo==='video'?'Esse vídeo ficou grande demais. Grave um mais curto.':'Essa foto é grande demais.');e.fim=true;throw e}
+        d.mime=(b.type||'').split(';')[0];d.dados=await base64(b);
+      }
+      await api(d);x.estado='ok';x.blob=null;feitos++;ver(x.selo,1);
+    }catch(e){
+      if(!e.fim&&++x.falhas<3)await new Promise(r=>setTimeout(r,1500*x.falhas));
+      else{x.estado='erro';x.msg=e.fim?e.message:'A internet falhou. Seu envio está guardado nesta tela.'}
+    }
+  }
+  andando=false;status();
+}
+$('denovo').onclick=()=>{fila.forEach(x=>{if(x.estado==='erro'){x.estado='espera';x.falhas=0}});andar()};
+addEventListener('beforeunload',e=>{if(real&&fila.some(x=>x.estado!=='ok'))e.preventDefault()});
+document.querySelectorAll('[data-foto]').forEach(b=>b.onclick=()=>{if(pronto()){missao=b.dataset.foto;$('arqfoto').click()}});
+$('arqfoto').onchange=e=>{for(const f of e.target.files)por('foto',f,missao,missao==='Pose de herói'?'s2':'s1');e.target.value=''};
+
+/* ---------- Gravador ---------- */
+let modo='',fluxo=null,grav=null,rel=0,blobRec=null,vez=0;
+const RM='Recado para os 15 anos';
+function desligar(){clearInterval(rel);if(grav&&grav.state!=='inactive'){grav.onstop=null;grav.stop()}grav=null;fluxo?.getTracks().forEach(t=>t.stop());fluxo=null}
+function limparMidia(){for(const m of[$('cam'),$('ouvir')]){m.pause();m.srcObject=null;m.removeAttribute('src');m.load()}if(tocada)URL.revokeObjectURL(tocada);tocada=''}
+async function abrir(m){
+  desligar();limparMidia();modo=m;blobRec=null;const minha=++vez;
+  $('rect').textContent=m==='texto'?'Escreva seu recado':'Fale com o Daniel';
+  $('recp').textContent=m==='texto'?'Ele vai ler quando fizer 15 anos.':'Preparando...';
+  ver('cam',m==='video');ver('ouvir',0);ver('tempo',m!=='texto');$('tempo').textContent=LIM;ver('texto',m==='texto');
+  ver('rgravar',m!=='texto');$('rgravar').disabled=true;ver('rparar',0);ver('renviar',m==='texto');ver('rrefazer',0);
+  if(!$('rec').open)$('rec').showModal();
+  if(m==='texto'){$('texto').focus();return}
+  try{
+    if(!self.MediaRecorder)throw new Error('sem gravador');
+    const s=await navigator.mediaDevices.getUserMedia({audio:true,video:m==='video'?{facingMode:'user',width:{ideal:640},height:{ideal:480}}:false});
+    if(minha!==vez||!$('rec').open){s.getTracks().forEach(t=>t.stop());return}
+    fluxo=s;$('recp').textContent='Quando estiver pronto, toque em Gravar.';$('rgravar').disabled=false;
+    if(m==='video'){const c=$('cam');c.classList.add('espelho');c.controls=false;c.muted=true;c.srcObject=s;c.play().catch(()=>{})}
+  }catch(e){
+    if(minha!==vez)return;
+    ver('cam',0);ver('tempo',0);$('rgravar').disabled=false;
+    $('recp').textContent=m==='video'?'Vamos usar a câmera do seu celular. Grave até 30 segundos.':'O microfone não abriu aqui. Você pode mandar em vídeo.';
+    $('rgravar').dataset.nativo='1';return;
+  }
+  delete $('rgravar').dataset.nativo;
+}
+document.querySelectorAll('[data-rec]').forEach(b=>b.onclick=()=>{if(pronto())abrir(b.dataset.rec)});
+$('rgravar').onclick=()=>{
+  if($('rgravar').dataset.nativo){$('arqvideo').click();return}
+  const tipos=modo==='video'?['video/mp4','video/webm;codecs=vp8,opus','video/webm']:['audio/mp4','audio/webm;codecs=opus','audio/webm'];
+  const mt=tipos.find(t=>MediaRecorder.isTypeSupported(t)),pedacos=[];
+  grav=new MediaRecorder(fluxo,{...(mt&&{mimeType:mt}),videoBitsPerSecond:1200000,audioBitsPerSecond:96000});
+  grav.ondataavailable=e=>{if(e.data.size)pedacos.push(e.data)};
+  const tipo=modo;
+  grav.onstop=()=>{const t=(grav?.mimeType||mt||tipo+'/webm').split(';')[0];const b=new Blob(pedacos,{type:t});grav=null;desligar();mostrar(b)};
+  grav.start(1000);let s=LIM;$('tempo').textContent=s;$('recp').textContent='Gravando...';ver('rgravar',0);ver('rparar',1);
+  rel=setInterval(()=>{$('tempo').textContent=--s;if(s<=0)parar()},1000);
+};
+function parar(){clearInterval(rel);if(grav&&grav.state!=='inactive')grav.stop()}
+$('rparar').onclick=parar;
+function mostrar(b){
+  limparMidia();blobRec=b;tocada=URL.createObjectURL(b);const v=modo==='video',m=v?$('cam'):$('ouvir');
+  ver('cam',v);ver('ouvir',!v);ver('tempo',0);$('cam').classList.remove('espelho');
+  m.muted=false;m.controls=true;m.src=tocada;$('recp').textContent='Ficou bom?';ver('rgravar',0);ver('rparar',0);ver('renviar',1);ver('rrefazer',1);
+}
+$('arqvideo').onchange=e=>{const f=e.target.files[0];e.target.value='';if(f){modo='video';mostrar(f)}};
+$('rrefazer').onclick=()=>abrir(modo);
+function fechar(){vez++;desligar();limparMidia();if($('rec').open)$('rec').close()}
+$('rfechar').onclick=fechar;$('rec').addEventListener('cancel',fechar);
+$('renviar').onclick=()=>{
+  if(modo==='texto'){const t=$('texto').value.trim();if(!t){$('texto').focus();return}por('texto',null,RM,'s3',t);$('texto').value=''}
+  else por(modo,blobRec,RM,'s3');
+  fechar();
+};
+
+/* ---------- Família ---------- */
+let itens=[],vistos=0,urls=[];
+async function listar(){
+  const j=await api({acao:'listar',senha:$('senha').value.trim()});
+  itens=j.itens.slice().reverse();vistos=0;urls.forEach(u=>URL.revokeObjectURL(u));urls=[];$('grade').replaceChildren();
+  ver('entrar',0);ver('album',1);
+  const n=t=>itens.filter(i=>i.tipo===t).length;
+  $('conta').textContent=itens.length?`Pessoas: ${new Set(itens.map(i=>i.nome.toLowerCase())).size}. Fotos: ${n('foto')}. Vídeos: ${n('video')}. Áudios: ${n('audio')}. Recados escritos: ${n('texto')}.`:'A cápsula ainda está vazia.';
+  if(j.pasta&&j.pasta.startsWith('https://')){$('drive').href=j.pasta;ver('drive',1)}
+  mostrarMais();
+}
+async function mostrarMais(){
+  const lote=itens.slice(vistos,vistos+12);vistos+=lote.length;ver('mais',vistos<itens.length);
+  const cartoes=lote.map(i=>{
+    const a=document.createElement('article'),q=document.createElement('div'),r=document.createElement('div'),n=document.createElement('strong'),x=document.createElement('button');
+    a.className='it';q.className='q';r.className='r';q.textContent='Carregando...';n.textContent=i.nome;x.textContent='Apagar';let certeza=false;
+    x.onclick=async()=>{
+      if(!certeza){certeza=true;x.textContent='Confirmar';setTimeout(()=>{certeza=false;x.textContent='Apagar'},4000);return}
+      x.disabled=true;try{await api({acao:'apagar',senha:$('senha').value.trim(),id:i.id});a.remove()}catch(e){x.disabled=false;x.textContent='Falhou'}
+    };
+    r.append(n,x);a.append(q,r);$('grade').append(a);return[i,q];
+  });
+  let k=0;
+  await Promise.all([0,1,2].map(async()=>{while(k<cartoes.length){const[i,q]=cartoes[k++];
+    try{
+      const f=await api({acao:'arquivo',senha:$('senha').value.trim(),id:i.id});let e;
+      if(i.tipo==='texto'){e=document.createElement('p');e.textContent=f.texto}
+      else{
+        const b=Uint8Array.from(atob(f.dados),c=>c.charCodeAt(0)),u=URL.createObjectURL(new Blob([b],{type:f.mime}));urls.push(u);
+        e=document.createElement({foto:'img',video:'video',audio:'audio'}[i.tipo]);e.src=u;
+        if(i.tipo==='foto')e.alt='Foto enviada por '+i.nome;else{e.controls=true;e.playsInline=true}
+      }
+      q.replaceChildren(e);
+    }catch(e){q.textContent='Não carregou. Veja no Drive.'}
+  }}));
+}
+$('entrar').onsubmit=async e=>{e.preventDefault();ver('erro',0);const b=e.target.querySelector('button');b.disabled=true;b.textContent='Abrindo...';
+  try{await listar()}catch(x){$('erro').textContent=x.fim?x.message:'Sem conexão. Tente de novo.';ver('erro',1)}b.disabled=false;b.textContent='Abrir a cápsula'};
+$('atualizar').onclick=()=>listar().catch(()=>{$('conta').textContent='Não atualizou. Tente de novo.'});
+$('mais').onclick=mostrarMais;
+
+/* ---------- Placa ---------- */
+function placa(){
+  if(!real){$('qr').textContent='O QR Code aparece aqui quando a cápsula for instalada.';return}
+  if(!self.qrcode){$('qr').textContent=SITE;return}
+  const q=qrcode(0,'M');q.addData(SITE);q.make();$('qr').innerHTML=q.createSvgTag({cellSize:4,margin:0,scalable:true});
+}
+$('imprimir').onclick=()=>{try{print()}catch(e){}};
+
+function rota(){
+  const h=location.hash.slice(1),t=['familia','placa'].includes(h)?h:'convidado';
+  for(const v of['convidado','familia','placa'])ver('v-'+v,v===t);if(t==='placa')placa();
+}
+ver('demo',!real);
+if(!real){$('demo').append(' Ver como: ');[['convidado','convidado'],['familia','família'],['placa','placa']].forEach(([h,n],i)=>{const a=document.createElement('a');a.href='#'+h;a.textContent=n;a.style.cssText='color:#ffd02e;display:inline-block;padding:4px 6px';$('demo').append(a)});ver('drive',0)}
+addEventListener('hashchange',rota);rota();
+}
+</script>
+</body>
+</html>
