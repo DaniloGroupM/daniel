@@ -1,0 +1,20 @@
+/* Coração-medalhão da Popsulo. --a: 0 fechado, 1 aberto. */
+.cm{--a:0;--roxo:#7a22e8;--lilas:#f4edff;--ao:clamp(0,calc(var(--a)*1.9),1);--f:clamp(0,calc((var(--a) - .28)/.72),1);position:relative;width:100%;aspect-ratio:1;perspective:1100px;isolation:isolate}
+.cm[data-tinta=branco]{--traco:#fff;--frente:#7a22e8;--dentro:#8f43f0;--costas:#9b55f5}
+.cm:not([data-tinta=branco]){--traco:var(--roxo);--frente:#fff;--dentro:#eadcff;--costas:var(--lilas)}
+.cm-sombra{position:absolute;left:calc(25% + var(--a)*8%);top:90%;width:50%;height:6%;border-radius:50%;background:#24104a;opacity:.13;filter:blur(10px)}
+.cm-peca{position:absolute;left:calc(19% + var(--a)*8%);top:29%;width:62%;aspect-ratio:1}
+.cm-peca svg{display:block;width:100%;height:100%;overflow:visible}
+.cm-fundo{z-index:1}
+.cm-carta{position:absolute;z-index:2;left:50%;top:50%;width:112%;max-width:none;height:auto;pointer-events:none;opacity:clamp(0,calc(var(--f)*5),1);transform:translate(-50%,-50%) translate(calc(2% + var(--a)*7% + var(--x)*var(--f)),calc(17% + var(--y)*var(--f))) rotate(calc(var(--r)*var(--f))) scale(calc(.42 + .66*var(--f)));transform-origin:46% 43%}
+.cm-foto1{--x:-13%;--y:-14%;--r:9deg}.cm-foto2{--x:11%;--y:-13%;--r:12deg}.cm-video{--x:0%;--y:-9%;--r:10deg}
+.cm-carta[data-fora]{opacity:0}
+.cm-tampa{z-index:3;transform-style:preserve-3d;transform-origin:5% 50%;transform:rotateY(calc(var(--ao)*-113deg))}
+.cm-face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.cm-verso{transform:rotateY(180deg)}
+.cm-olho{transform-box:fill-box;transform-origin:50% 50%}
+.cm-flutua{animation:cm-flutua 6s ease-in-out infinite}
+.cm-pisca .cm-olho{animation:cm-pisca 4.8s ease-in-out infinite}
+@keyframes cm-flutua{50%{transform:translateY(-2.2%)}}
+@keyframes cm-pisca{0%,86%,100%{transform:scaleY(1)}91%{transform:scaleY(.12)}96%{transform:scaleY(1.12)}}
+@media (prefers-reduced-motion:reduce){.cm-flutua,.cm-pisca .cm-olho{animation:none}}
